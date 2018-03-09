@@ -1,0 +1,1 @@
+<img src="https://github.com/typerror/Borders/blob/master/data/load_black.svg" width="101px" height="101px">
